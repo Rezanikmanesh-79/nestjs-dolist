@@ -1,0 +1,14 @@
+nest g co -> generate controller
+nest g s -> generate service 
+nest g module  -> g module coffees
+  make all above `nest g resource coffees`
+
+  nest g class coffees/dto/create-coffee.dto --no-spec
+  nest g class coffees/dto/update-coffee.dto --no-spec
+
+  npm install class-validator class-transformer
+  npm i @nestjs/mapped-types
+
+
+------------------------------------------------------
+npx typeorm migration:create src/migrations/CoffeeRefactor
